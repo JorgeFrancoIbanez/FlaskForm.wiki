@@ -1,5 +1,3 @@
-# Virtual enviroment (local TESTS) 
-
 As is said in the Flask Documentation, virtualenv allow you to change between different versions of Python or different versions of Python libraries to use it for different projects no only for Flask-based web applications.  More information: http://docs.python-guide.org/en/latest/dev/virtualenvs/
 
 ## Installation 
