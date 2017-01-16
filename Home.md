@@ -1,4 +1,3 @@
-#Wiki in progress ;)
 Welcome to this Flask application deploy wiki!
 
 Hi! My name is Jorge and I'm going to show you how this works!.
