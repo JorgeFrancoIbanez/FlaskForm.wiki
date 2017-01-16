@@ -1,33 +1,12 @@
 #Wiki in progress ;)
-Welcome to the this Flask application deploy wiki!
+Welcome to this Flask application deploy wiki!
 
-Hi My name is Jorge and I'm going to show you how this works!.
+Hi! My name is Jorge and I'm going to show you how this works!.
 
-+ First we need Ansbile:
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-+ asd
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-+ asd
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-+ asd
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
-    1. sdfdsf
+1. [Configuring a virtual environmt for local test](https://github.com/JorgeFrancoIbanez/FlaskForm/wiki/Virtual-enviroment-(local-TESTS))
+   
+2. [Introduction to flask applications]()
+
+2. [What is Ansible?]()
+
+2. [Running some scripts]()
