@@ -10,6 +10,7 @@
     |---- pip.yml
     |---- gitclone.yml
     |---- ufw.yml
+    |---- php.yml
     |conf/ 
     |---- virthost.conf
     |---- form.sql
@@ -31,6 +32,7 @@ The **yaml/** contains all the playbook used to deploy the server configurations
 + **pip.yml**    : get the last version of pip.
 + **gitclone.yml**    : clone the project repo into "**/var/www/html/FlaskForm**".
 + **ufw.yml**    : set the firewall.
++ **php.yml**    : configure php.
 
 The **conf/** folder has files needed to deploy **this** application (Some can be used as a template).
 
