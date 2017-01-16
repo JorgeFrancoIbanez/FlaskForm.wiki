@@ -1,3 +1,5 @@
+Follow the Wiki 
+
 1. [Configuring a virtual environment for local test](https://github.com/JorgeFrancoIbanez/FlaskForm/wiki/Virtual-enviroment-(local-TESTS))
    
 2. [The FlaskForm application](https://github.com/JorgeFrancoIbanez/FlaskForm/wiki/The-FlaskForm-application)
