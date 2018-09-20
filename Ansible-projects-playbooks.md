@@ -1,40 +1,40 @@
 Lets explain what happend in every playbook
 
 ##deploy.yml
-    ---
-    - name: Deploy server
-      hosts: web
-      user: ubuntu
-      sudo: yes
-      vars:
-        App_name: FlaskForm
-        MySQL_root_pass: root
-        ubuntu_required_packages:
-          - libpq-dev
-          - libmysqlclient-dev
-          - libxml2-dev
-          - libjpeg62
-          - libjpeg62-dev
-          - libfreetype6
-          - libfreetype6-dev
-          - zlib1g-dev
-          - mysql-client
-          - python-dev
-          - python-setuptools
-          - python-imaging
-          - python-mysqldb
-          - python-psycopg2
-          - git-core
-          - libapache2-mod-wsgi
-          - php5
-          - libapache2-mod-php5
-          - php5-mcrypt
-          - apache2
-          - ufw
-        pip_requerid_libraries:
-          - virtualenv
-          - flask
-          - flask-mysql
+>     ---
+>     - name: Deploy server
+>       hosts: web
+>       user: ubuntu
+>       sudo: yes
+>       vars:
+>         App_name: FlaskForm
+>         MySQL_root_pass: root
+>         ubuntu_required_packages:
+>           - libpq-dev
+>           - libmysqlclient-dev
+>           - libxml2-dev
+>           - libjpeg62
+>           - libjpeg62-dev
+>           - libfreetype6
+>           - libfreetype6-dev
+>           - zlib1g-dev
+>           - mysql-client
+>           - python-dev
+>           - python-setuptools
+>           - python-imaging
+>           - python-mysqldb
+>           - python-psycopg2
+>           - git-core
+>           - libapache2-mod-wsgi
+>           - php5
+>           - libapache2-mod-php5
+>           - php5-mcrypt
+>           - apache2
+>           - ufw
+>         pip_requerid_libraries:
+>           - virtualenv
+>           - flask
+>           - flask-mysql
 
 + The key "**- name:**" define the name an operation that will be displayed in the terminal.
 + The key "**hosts: web**" define the host group.
